@@ -11,9 +11,26 @@ undergraduate at IIT Kanpur, department of intelligent systems. I build things f
 
 ### stack
 
+**security and systems**
+
+![AFL++](https://img.shields.io/badge/AFL%2B%2B-333333?style=flat)
+![libFuzzer](https://img.shields.io/badge/libFuzzer-333333?style=flat)
+![OSS-Fuzz](https://img.shields.io/badge/OSS--Fuzz-333333?style=flat)
+![Sanitizers](https://img.shields.io/badge/ASan%20%2F%20UBSan-262D3A?style=flat&logo=llvm&logoColor=white)
+![QEMU](https://img.shields.io/badge/QEMU-FF6600?style=flat&logo=qemu&logoColor=white)
+![GDB](https://img.shields.io/badge/GDB-333333?style=flat)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
+![Android NDK](https://img.shields.io/badge/Android%20NDK-3DDC84?style=flat&logo=android&logoColor=white)
+
+**languages and web**
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
