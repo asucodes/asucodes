@@ -24,6 +24,25 @@ undergraduate at IIT Kanpur, department of intelligent systems. I build things f
 
 ---
 
+### merged pull requests
+
+- [freeDiameter/freeDiameter#107](https://github.com/freeDiameter/freeDiameter/pull/107): libfdproto: do not return invalid AVPs from `fd_msg_search_avp()`
+- [freeDiameter/freeDiameter#106](https://github.com/freeDiameter/freeDiameter/pull/106): libfdproto: fix UBSan reports in dictionary construction and lookup
+
+<details>
+<summary>in review</summary>
+
+- [AFLplusplus/qemuafl#89](https://github.com/AFLplusplus/qemuafl/pull/89): cpu-exec: attach the persistent sync word by its offset in the map
+- [open5gs/open5gs#5253](https://github.com/open5gs/open5gs/pull/5253): [Diameter] skip AVPs that do not resolve against the dictionary
+- [open5gs/open5gs#5247](https://github.com/open5gs/open5gs/pull/5247): OSS-Fuzz: add Diameter fuzzers (S6a/Gx/Rx/Cx)
+- [rizinorg/rizin#6988](https://github.com/rizinorg/rizin/pull/6988): fix concatenated gzip members in the gzip I/O plugin
+- [mandiant/capa#3230](https://github.com/mandiant/capa/pull/3230): fix numeric count feature rendering in very verbose output
+- [mandiant/capa#3213](https://github.com/mandiant/capa/pull/3213): fix location metadata when loading cached rules
+
+</details>
+
+---
+
 ### stats
 
 <p>
