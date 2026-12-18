@@ -1,0 +1,10 @@
+[
+  {
+    "id": "GHSA-9w93-gg67-jc44",
+    "repo": "mindersec/minder",
+    "severity": "critical",
+    "summary": "Minder's minder.yq.evaluate remediation could read the server's environment and files",
+    "url": "https://github.com/mindersec/minder/security/advisories/GHSA-9w93-gg67-jc44",
+    "fix": { "label": "mindersec/minder#7577", "url": "https://github.com/mindersec/minder/pull/7577" }
+  }
+]

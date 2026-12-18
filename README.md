@@ -1,4 +1,7 @@
-<img align="right" height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asucodes&layout=compact&theme=default&hide_border=true" alt="Top languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/court-night.svg">
+  <img src="assets/court-day.svg" width="100%" alt="In the Court of Open Source: a courtroom drawn from my GitHub activity">
+</picture>
 
 ### hi, I'm asu
 
@@ -6,6 +9,66 @@ undergraduate at IIT Kanpur, department of intelligent systems
 
 - currently focused on security research and fuzzing, systems programming, networking and web engineering
 - comfortable across the stack: from deploying Linux servers to shipping production web apps
+
+---
+
+### in the court of open source
+
+<!-- COURT:START -->
+#### Cause list
+
+| Bill | Court | Stage |
+|---|---|---|
+| [No. 7434](https://github.com/mindersec/minder/pull/7434): Allow exception create to look up the entity by name | mindersec/minder | In Committee |
+| [No. 16821](https://github.com/google/oss-fuzz/pull/16821): open5gs: build diameter\_message\_fuzz | google/oss-fuzz | In Committee |
+| [No. 6](https://github.com/shivam-0806/aata_chakki/pull/6): Chakki backend | shivam-0806/aata\_chakki | In Committee |
+| [No. 3230](https://github.com/mandiant/capa/pull/3230): Fix numeric count feature rendering in very verbose output | mandiant/capa | In Committee |
+| [No. 3213](https://github.com/mandiant/capa/pull/3213): Fix location metadata when loading cached rules | mandiant/capa | In Committee |
+| [No. 6988](https://github.com/rizinorg/rizin/pull/6988): Fix concatenated gzip members in the gzip I/O plugin | rizinorg/rizin | In Committee |
+
+#### Reported judgments
+
+- *In re Minder*, [No. 7577](https://github.com/mindersec/minder/pull/7577) (2026). *Held:* `yq.evaluate` has no right to the server's environment.
+- *In re Open5gs*, [No. 5247](https://github.com/open5gs/open5gs/pull/5247) (2026). *Ordered:* OSS-Fuzz: Add new fuzzer/corpus/dict targets Diameter (S6a/Gx/Rx/Cx).
+- *In re Minder*, [No. 7442](https://github.com/mindersec/minder/pull/7442) (2026). *Ordered:* Lay out YAML in profile rule definition cells.
+- *In re Minder*, [No. 7412](https://github.com/mindersec/minder/pull/7412) (2026). *Ordered:* Page evaluation history on time and id.
+- *In re Qemuafl*, [No. 89](https://github.com/AFLplusplus/qemuafl/pull/89) (2026). *Ordered:* cpu-exec: attach the persistent sync word by its offset in the map.
+- *In re Open5gs*, [No. 5253](https://github.com/open5gs/open5gs/pull/5253) (2026). *Ordered:* \[Diameter\] Skip AVPs that do not resolve against the dictionary (#5252).
+- *In re FreeDiameter*, [No. 107](https://github.com/freeDiameter/freeDiameter/pull/107) (2026). *Ordered:* libfdproto: do not return invalid AVPs from fd\_msg\_search\_avp().
+- *In re FreeDiameter*, [No. 106](https://github.com/freeDiameter/freeDiameter/pull/106) (2026). *Ordered:* libfdproto: fix UBSan reports in dictionary construction and lookup.
+- *In re Aata\_chakki*, [No. 27](https://github.com/shivam-0806/aata_chakki/pull/27) (2026). *Ordered:* Fix 7 problems found in the AC15 benchmark campaign.
+- *In re Aata\_chakki*, [No. 25](https://github.com/shivam-0806/aata_chakki/pull/25) (2026). *Ordered:* triage: CVSS vector and a direct-call path across binaries.
+- *In re Aata\_chakki*, [No. 23](https://github.com/shivam-0806/aata_chakki/pull/23) (2026). *Ordered:* novelty: keep the environment selector out of the AFL input.
+- *In re Aata\_chakki*, [No. 22](https://github.com/shivam-0806/aata_chakki/pull/22) (2026). *Ordered:* run: replay saved crashes on a second image with --diff.
+- *In re Aata\_chakki*, [No. 15](https://github.com/shivam-0806/aata_chakki/pull/15) (2026). *Ordered:* auto: fuzz the top three daemons at once.
+- *In re Aata\_chakki*, [No. 16](https://github.com/shivam-0806/aata_chakki/pull/16) (2026). *Ordered:* adaptive: count at most one crash per slice.
+- *In re Aata\_chakki*, [No. 14](https://github.com/shivam-0806/aata_chakki/pull/14) (2026). *Ordered:* Remove the frozen v6 and v7 pipelines.
+- *In re Aata\_chakki*, [No. 13](https://github.com/shivam-0806/aata_chakki/pull/13) (2026). *Ordered:* auto: admit daemons by protocol, not by import score.
+- *In re Aata\_chakki*, [No. 11](https://github.com/shivam-0806/aata_chakki/pull/11) (2026). *Ordered:* Fuzz the ranked network daemons when no target is named.
+- *In re Agent-Zero-Takneek*, [No. 13](https://github.com/ShubhgIITK25/Agent-Zero-Takneek/pull/13) (2026). *Ordered:* feat: complete UI/UX overhaul and orchestrator auto….
+
+<details><summary>Struck down (2)</summary>
+
+- ~~[awesome-opencode/awesome-opencode#948](https://github.com/awesome-opencode/awesome-opencode/pull/948): Add OpenIntercept to plugins~~
+- ~~[AlokYadavCodes/track-my-course#9](https://github.com/AlokYadavCodes/track-my-course/pull/9): Update content\_script.js~~
+
+</details>
+
+#### Statute book
+
+- **[The OpenIntercept Act, 2026](https://github.com/asucodes/OpenIntercept).** Models trust their tools blindly.
+- **[The honeybe Act, 2026](https://github.com/asucodes/honeybe).** Intelligent bug bounty opportunity index.
+- **[The HousemanFS Act, 2026](https://github.com/asucodes/HousemanFS).** Read-only filesystem accounting for Windows.
+- **[The streamit Act, 2025](https://github.com/asucodes/streamit).** A real-time WebRTC Watchparty app that lets one user stream their screen or camera while others watch live and interact instantly.
+- **[The bypass-DPI-on-firewalls Act, 2025](https://github.com/asucodes/bypass-DPI-on-firewalls).** Achieve stable, low-latency connection behind restrictive firewalls.
+- **[The dumb-oedipus-wordle-engine Act, 2026](https://github.com/asucodes/dumb-oedipus-wordle-engine).** solve any wordle challenge guaranteed in 5 hits.
+
+#### Exhibits
+
+- **Exhibit A**, [GHSA-9w93-gg67-jc44](https://github.com/mindersec/minder/security/advisories/GHSA-9w93-gg67-jc44) (critical): Minder's minder.yq.evaluate remediation could read the server's environment and files. Fixed in [mindersec/minder#7577](https://github.com/mindersec/minder/pull/7577).
+<!-- COURT:END -->
+
+<sub>The drawing and everything in this section are regenerated every six hours from the GitHub API by [scripts/render.mjs](scripts/render.mjs). Jurors are my last twelve commits, the bench is the upstreams I send patches to, the gallery is my followers.</sub>
 
 ---
 
@@ -38,41 +101,6 @@ undergraduate at IIT Kanpur, department of intelligent systems
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat)
-
----
-
-### security advisories
-
-- [GHSA-9w93-gg67-jc44](https://github.com/mindersec/minder/security/advisories/GHSA-9w93-gg67-jc44): Minder's `minder.yq.evaluate` remediation could read the server's environment and files (critical, fixed in [mindersec/minder#7577](https://github.com/mindersec/minder/pull/7577))
-
----
-
-### pull requests
-
-<details>
-<summary>merged</summary>
-
-- [open5gs/open5gs#5247](https://github.com/open5gs/open5gs/pull/5247): OSS-Fuzz: add Diameter fuzzers (S6a/Gx/Rx/Cx)
-- [mindersec/minder#7577](https://github.com/mindersec/minder/pull/7577): disable yq env and file operators in remediation
-- [mindersec/minder#7442](https://github.com/mindersec/minder/pull/7442): lay out YAML in profile rule definition cells
-- [mindersec/minder#7412](https://github.com/mindersec/minder/pull/7412): page evaluation history on time and id
-- [AFLplusplus/qemuafl#89](https://github.com/AFLplusplus/qemuafl/pull/89): cpu-exec: attach the persistent sync word by its offset in the map
-- [open5gs/open5gs#5253](https://github.com/open5gs/open5gs/pull/5253): [Diameter] skip AVPs that do not resolve against the dictionary
-- [freeDiameter/freeDiameter#107](https://github.com/freeDiameter/freeDiameter/pull/107): libfdproto: do not return invalid AVPs from `fd_msg_search_avp()`
-- [freeDiameter/freeDiameter#106](https://github.com/freeDiameter/freeDiameter/pull/106): libfdproto: fix UBSan reports in dictionary construction and lookup
-
-</details>
-
-<details>
-<summary>in review</summary>
-
-- [google/oss-fuzz#16821](https://github.com/google/oss-fuzz/pull/16821): open5gs: build the Diameter message fuzzer
-- [mindersec/minder#7434](https://github.com/mindersec/minder/pull/7434): allow exception create to look up the entity by name
-- [rizinorg/rizin#6988](https://github.com/rizinorg/rizin/pull/6988): fix concatenated gzip members in the gzip I/O plugin
-- [mandiant/capa#3230](https://github.com/mandiant/capa/pull/3230): fix numeric count feature rendering in very verbose output
-- [mandiant/capa#3213](https://github.com/mandiant/capa/pull/3213): fix location metadata when loading cached rules
-
-</details>
 
 ---
 

@@ -1,0 +1,779 @@
+{
+  "generatedAt": "2026-12-18T02:39:42.345Z",
+  "login": "asucodes",
+  "bio": "proprietary software is an injustice //\r\n\r\nfull time student @iitk. part-time hacker",
+  "followers": {
+    "count": 11,
+    "logins": [
+      "0xAshirvad",
+      "ck159king",
+      "aouxwoux",
+      "HanuP69",
+      "immobilesmile70",
+      "Justintoptier",
+      "MUSKANMEHTO",
+      "anand-vaish-git",
+      "DevHawkNov",
+      "addhyan33",
+      "Ishit-1290"
+    ]
+  },
+  "pinned": [
+    {
+      "name": "OpenIntercept",
+      "nameWithOwner": "asucodes/OpenIntercept",
+      "description": "Models trust their tools blindly. OpenIntercept puts that trust boundary in your hands; an OpenCode plugin to hold, inspect, edit, spoof, or drop any tool call before the model sees it. Local-only, no telemetry.",
+      "url": "https://github.com/asucodes/OpenIntercept",
+      "createdAt": "2026-10-25T23:33:04Z"
+    },
+    {
+      "name": "honeybe",
+      "nameWithOwner": "asucodes/honeybe",
+      "description": "Intelligent bug bounty opportunity index. Aggregates programs across HackerOne, Bugcrowd, Intigriti and YesWeHack, then ranks them on payout reliability, crowding, response and scope fit, with a searchable 2,900+ program catalog, six-hour crawls and browser only personalization.",
+      "url": "https://github.com/asucodes/honeybe",
+      "createdAt": "2026-10-20T17:17:46Z"
+    },
+    {
+      "name": "HousemanFS",
+      "nameWithOwner": "asucodes/HousemanFS",
+      "description": "Read-only filesystem accounting for Windows. Explains every byte on a volume, verifies what is actually reclaimable, and says so when the answer is nothing.",
+      "url": "https://github.com/asucodes/HousemanFS",
+      "createdAt": "2026-09-23T09:40:12Z"
+    },
+    {
+      "name": "streamit",
+      "nameWithOwner": "asucodes/streamit",
+      "description": "A real-time WebRTC Watchparty app that lets one user stream their screen or camera while others watch live and interact instantly. Built for low latency and smooth interaction, it combines WebRTC P2P streaming, Socket.IO signaling, and a clean React UI.",
+      "url": "https://github.com/asucodes/streamit",
+      "createdAt": "2025-12-18T08:25:37Z"
+    },
+    {
+      "name": "bypass-DPI-on-firewalls",
+      "nameWithOwner": "asucodes/bypass-DPI-on-firewalls",
+      "description": "Achieve stable, low-latency connection behind restrictive firewalls. Documents investigation & provides manual setup guides for VLESS+WS+TLS (Nginx/Xray) and discussed other protocols(Hysteria2,IKev2)",
+      "url": "https://github.com/asucodes/bypass-DPI-on-firewalls",
+      "createdAt": "2025-10-22T05:52:01Z"
+    },
+    {
+      "name": "dumb-oedipus-wordle-engine",
+      "nameWithOwner": "asucodes/dumb-oedipus-wordle-engine",
+      "description": "solve any wordle challenge guaranteed in 5 hits ",
+      "url": "https://github.com/asucodes/dumb-oedipus-wordle-engine",
+      "createdAt": "2026-07-17T04:30:01Z"
+    }
+  ],
+  "commits": [
+    {
+      "sha": "d1cdf4f5b20168a7f0efed9ff6a12043bd7acee0",
+      "repo": "asucodes/asucodes",
+      "message": "Put merged PRs in a dropdown",
+      "date": "2026-12-18T07:48:06.000+05:30",
+      "url": "https://github.com/asucodes/asucodes/commit/d1cdf4f5b20168a7f0efed9ff6a12043bd7acee0",
+      "additions": 6,
+      "deletions": 1
+    },
+    {
+      "sha": "915f5ad3c80db063bc2f6e6a784bb013ff192a63",
+      "repo": "asucodes/asucodes",
+      "message": "Add the Minder advisory and move merged PRs out of review",
+      "date": "2026-12-18T07:46:08.000+05:30",
+      "url": "https://github.com/asucodes/asucodes/commit/915f5ad3c80db063bc2f6e6a784bb013ff192a63",
+      "additions": 12,
+      "deletions": 1
+    },
+    {
+      "sha": "49d9595e863f45e8e453779a65760c25f14615ce",
+      "repo": "mindersec/minder",
+      "message": "Disable yq env and file operators in remediation (#7577)",
+      "date": "2026-12-17T22:31:33.000+05:30",
+      "url": "https://github.com/mindersec/minder/commit/49d9595e863f45e8e453779a65760c25f14615ce",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "sha": "c7a6c303b6e8cbd24d3810cdd96a9cfcc92ee200",
+      "repo": "asucodes/onefivenine",
+      "message": "Use static max-parallel 40",
+      "date": "2026-12-16T22:46:40.000+01:00",
+      "url": "https://github.com/asucodes/onefivenine/commit/c7a6c303b6e8cbd24d3810cdd96a9cfcc92ee200",
+      "additions": 1,
+      "deletions": 7
+    },
+    {
+      "sha": "638d5fcf20f050446ca4e2d38a0a6122cfc94b97",
+      "repo": "asucodes/onefivenine",
+      "message": "Fix plan outputs and scrape job condition",
+      "date": "2026-12-16T22:45:24.000+01:00",
+      "url": "https://github.com/asucodes/onefivenine/commit/638d5fcf20f050446ca4e2d38a0a6122cfc94b97",
+      "additions": 12,
+      "deletions": 7
+    },
+    {
+      "sha": "adfb61f640aa6212222f658a925e26b41b02beaa",
+      "repo": "asucodes/onefivenine",
+      "message": "Origin-IP fetch mode, parser fix for villages without LGD code, Actions workflow v2",
+      "date": "2026-12-16T22:42:25.000+01:00",
+      "url": "https://github.com/asucodes/onefivenine/commit/adfb61f640aa6212222f658a925e26b41b02beaa",
+      "additions": 281,
+      "deletions": 102
+    },
+    {
+      "sha": "4a8189b09ba2e4f6a12f47a6ee9502a904bafd5d",
+      "repo": "asucodes/onefivenine",
+      "message": "probe origin ip",
+      "date": "2026-12-16T22:34:59.000+01:00",
+      "url": "https://github.com/asucodes/onefivenine/commit/4a8189b09ba2e4f6a12f47a6ee9502a904bafd5d",
+      "additions": 11,
+      "deletions": 43
+    },
+    {
+      "sha": "858465d1470cab41a89ed9f5e1ec518b31433c23",
+      "repo": "asucodes/onefivenine",
+      "message": "probe browser challenge",
+      "date": "2026-12-16T22:33:00.000+01:00",
+      "url": "https://github.com/asucodes/onefivenine/commit/858465d1470cab41a89ed9f5e1ec518b31433c23",
+      "additions": 38,
+      "deletions": 36
+    },
+    {
+      "sha": "c0932f7852e7129162c16ce593e45a7264b5b1f2",
+      "repo": "asucodes/onefivenine",
+      "message": "probe tls12",
+      "date": "2026-12-16T22:28:09.000+01:00",
+      "url": "https://github.com/asucodes/onefivenine/commit/c0932f7852e7129162c16ce593e45a7264b5b1f2",
+      "additions": 29,
+      "deletions": 15
+    },
+    {
+      "sha": "02d24b9dad2d01ad40bf7b4bc1f4c52f6f19366d",
+      "repo": "asucodes/onefivenine",
+      "message": "probe http stacks",
+      "date": "2026-12-16T22:26:52.000+01:00",
+      "url": "https://github.com/asucodes/onefivenine/commit/02d24b9dad2d01ad40bf7b4bc1f4c52f6f19366d",
+      "additions": 35,
+      "deletions": 0
+    },
+    {
+      "sha": "c235f7e8408fd73dcb7d314c0142d495fc4de3e6",
+      "repo": "asucodes/onefivenine",
+      "message": "Add per-job proxy support; remove probe workflow",
+      "date": "2026-12-16T22:25:19.000+01:00",
+      "url": "https://github.com/asucodes/onefivenine/commit/c235f7e8408fd73dcb7d314c0142d495fc4de3e6",
+      "additions": 41,
+      "deletions": 16
+    },
+    {
+      "sha": "d591c293467be603a18d569d7ccf93f777ec9df4",
+      "repo": "asucodes/onefivenine",
+      "message": "probe workflow",
+      "date": "2026-12-16T22:24:05.000+01:00",
+      "url": "https://github.com/asucodes/onefivenine/commit/d591c293467be603a18d569d7ccf93f777ec9df4",
+      "additions": 14,
+      "deletions": 0
+    },
+    {
+      "sha": "8334d6cf37aeb3f52e908a2188d17d655842df7d",
+      "repo": "asucodes/HousemanFS",
+      "message": "Remove workflow",
+      "date": "2026-12-16T22:14:12.000+01:00",
+      "url": "https://github.com/asucodes/HousemanFS/commit/8334d6cf37aeb3f52e908a2188d17d655842df7d",
+      "additions": 0,
+      "deletions": 21
+    },
+    {
+      "sha": "ed3b86e01175a4c1812196c93d7b48adf2f807b3",
+      "repo": "asucodes/zarf-airgap-osv",
+      "message": "Remove workflow",
+      "date": "2026-12-16T22:14:02.000+01:00",
+      "url": "https://github.com/asucodes/zarf-airgap-osv/commit/ed3b86e01175a4c1812196c93d7b48adf2f807b3",
+      "additions": 0,
+      "deletions": 111
+    },
+    {
+      "sha": "c7f1b5e0345acab7fcc26b8bfd823e2dd839bce1",
+      "repo": "asucodes/honeybe",
+      "message": "Remove workflow",
+      "date": "2026-12-16T22:13:56.000+01:00",
+      "url": "https://github.com/asucodes/honeybe/commit/c7f1b5e0345acab7fcc26b8bfd823e2dd839bce1",
+      "additions": 0,
+      "deletions": 45
+    },
+    {
+      "sha": "60e180cfad6c701a6c925fb463c6368426f8af44",
+      "repo": "asucodes/honeybe",
+      "message": "Remove workflow",
+      "date": "2026-12-16T22:13:54.000+01:00",
+      "url": "https://github.com/asucodes/honeybe/commit/60e180cfad6c701a6c925fb463c6368426f8af44",
+      "additions": 0,
+      "deletions": 48
+    },
+    {
+      "sha": "11659b25260a94d79f721ad2d5f9938e6c12d100",
+      "repo": "asucodes/onefivenine",
+      "message": "Remove check workflow",
+      "date": "2026-12-16T22:09:30.000+01:00",
+      "url": "https://github.com/asucodes/onefivenine/commit/11659b25260a94d79f721ad2d5f9938e6c12d100",
+      "additions": 0,
+      "deletions": 21
+    },
+    {
+      "sha": "585212b2a87815cbb3d5c3007ad87380a3cfbd1d",
+      "repo": "asucodes/onefivenine",
+      "message": "Fix workflow task id computation",
+      "date": "2026-12-16T22:02:51.000+01:00",
+      "url": "https://github.com/asucodes/onefivenine/commit/585212b2a87815cbb3d5c3007ad87380a3cfbd1d",
+      "additions": 4,
+      "deletions": 1
+    },
+    {
+      "sha": "84ed603235ca8a1eef1542d8c115e8482b212182",
+      "repo": "asucodes/onefivenine",
+      "message": "Initial commit: onefivenine scraper pipeline, parsers, dashboard, Actions workflow",
+      "date": "2026-12-16T22:01:56.000+01:00",
+      "url": "https://github.com/asucodes/onefivenine/commit/84ed603235ca8a1eef1542d8c115e8482b212182",
+      "additions": 102150,
+      "deletions": 0
+    },
+    {
+      "sha": "76ca7eb217ccdb7402a8de92166987ae943569c3",
+      "repo": "asucodes/whoami",
+      "message": "OSS-CRS proposal: note #5247 is merged and link the OSS-Fuzz PR",
+      "date": "2026-12-16T12:11:43.000+05:30",
+      "url": "https://github.com/asucodes/whoami/commit/76ca7eb217ccdb7402a8de92166987ae943569c3",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "sha": "fc9a7ce7f6fdabb77e6fe3bb2e4ea20c055a8a9d",
+      "repo": "asucodes/whoami",
+      "message": "Posts: remove emojis",
+      "date": "2026-12-13T19:55:06.000+05:30",
+      "url": "https://github.com/asucodes/whoami/commit/fc9a7ce7f6fdabb77e6fe3bb2e4ea20c055a8a9d",
+      "additions": 15,
+      "deletions": 15
+    },
+    {
+      "sha": "e9733264d7b11cfe61725cb947c38329f00cab07",
+      "repo": "asucodes/whoami",
+      "message": "Posts: rewrite from the originals as flowing narration (all except 121)",
+      "date": "2026-12-13T10:49:04.000+05:30",
+      "url": "https://github.com/asucodes/whoami/commit/e9733264d7b11cfe61725cb947c38329f00cab07",
+      "additions": 141,
+      "deletions": 292
+    },
+    {
+      "sha": "8884b0b4b654cdc03c2cc45239b3b397a94feff7",
+      "repo": "asucodes/whoami",
+      "message": "Posts: rewrite prose in the house voice (all except 121)",
+      "date": "2026-12-13T10:18:10.000+05:30",
+      "url": "https://github.com/asucodes/whoami/commit/8884b0b4b654cdc03c2cc45239b3b397a94feff7",
+      "additions": 367,
+      "deletions": 189
+    },
+    {
+      "sha": "c100974f521381f9ef4ad347e51e1cddaee58ee1",
+      "repo": "asucodes/hackertube-feed",
+      "message": "Open the README on the traffic drop, then how to install both builds.",
+      "date": "2026-12-13T09:41:10.000+05:30",
+      "url": "https://github.com/asucodes/hackertube-feed/commit/c100974f521381f9ef4ad347e51e1cddaee58ee1",
+      "additions": 42,
+      "deletions": 0
+    },
+    {
+      "sha": "bd18aabca7ad68234cdfaddef157d856beb4b6de",
+      "repo": "asucodes/hackertube-feed",
+      "message": "Publish a zip each browser can load without the other's manifest keys.",
+      "date": "2026-12-13T09:41:10.000+05:30",
+      "url": "https://github.com/asucodes/hackertube-feed/commit/bd18aabca7ad68234cdfaddef157d856beb4b6de",
+      "additions": 93,
+      "deletions": 0
+    },
+    {
+      "sha": "62ebbceaaaed61751bf8dec1b2dad56671d85bee",
+      "repo": "asucodes/hackertube-feed",
+      "message": "Make the feed, search, and popup checkable from a local page.",
+      "date": "2026-12-13T09:41:09.000+05:30",
+      "url": "https://github.com/asucodes/hackertube-feed/commit/62ebbceaaaed61751bf8dec1b2dad56671d85bee",
+      "additions": 42,
+      "deletions": 0
+    },
+    {
+      "sha": "00dec3002ce31f632fec0b573b370ae7943db467",
+      "repo": "asucodes/hackertube-feed",
+      "message": "Let the toolbar menu pick topics and turn catalog search on.",
+      "date": "2026-12-13T09:41:09.000+05:30",
+      "url": "https://github.com/asucodes/hackertube-feed/commit/00dec3002ce31f632fec0b573b370ae7943db467",
+      "additions": 296,
+      "deletions": 0
+    },
+    {
+      "sha": "2a5cca067645503bafa7c0a736ee1412b5eba43f",
+      "repo": "asucodes/hackertube-feed",
+      "message": "Show the catalog on the YouTube homepage and mark the tab while it is on.",
+      "date": "2026-12-13T09:41:09.000+05:30",
+      "url": "https://github.com/asucodes/hackertube-feed/commit/2a5cca067645503bafa7c0a736ee1412b5eba43f",
+      "additions": 1300,
+      "deletions": 0
+    },
+    {
+      "sha": "3963d406118f7844783d52a8f6cdf3814cc284b1",
+      "repo": "asucodes/hackertube-feed",
+      "message": "Ask hackertube.org from the worker so the page never builds those URLs.",
+      "date": "2026-12-13T09:41:09.000+05:30",
+      "url": "https://github.com/asucodes/hackertube-feed/commit/3963d406118f7844783d52a8f6cdf3814cc284b1",
+      "additions": 100,
+      "deletions": 0
+    },
+    {
+      "sha": "f6453c88f1519bad6725eb5ecdf7f746a27fb972",
+      "repo": "asucodes/hackertube-feed",
+      "message": "Catch bad video ids and shelf URLs before they reach the page.",
+      "date": "2026-12-13T09:41:09.000+05:30",
+      "url": "https://github.com/asucodes/hackertube-feed/commit/f6453c88f1519bad6725eb5ecdf7f746a27fb972",
+      "additions": 84,
+      "deletions": 0
+    }
+  ],
+  "prs": [
+    {
+      "repo": "mindersec/minder",
+      "name": "minder",
+      "org": "mindersec",
+      "number": 7434,
+      "title": "Allow exception create to look up the entity by name",
+      "url": "https://github.com/mindersec/minder/pull/7434",
+      "state": "OPEN",
+      "reviewDecision": "REVIEW_REQUIRED",
+      "mergedAt": null,
+      "closedAt": null,
+      "createdAt": "2026-12-11T16:26:30Z",
+      "updatedAt": "2026-12-17T17:23:13Z",
+      "reviewers": [
+        {
+          "login": "evankanderson",
+          "at": "2026-12-16T07:45:33Z"
+        },
+        {
+          "login": "codejasleen",
+          "at": "2026-12-11T17:57:59Z"
+        },
+        {
+          "login": "intelligent-ears",
+          "at": "2026-12-14T18:29:50Z"
+        }
+      ]
+    },
+    {
+      "repo": "mindersec/minder",
+      "name": "minder",
+      "org": "mindersec",
+      "number": 7577,
+      "title": "Disable yq env and file operators in remediation",
+      "url": "https://github.com/mindersec/minder/pull/7577",
+      "state": "MERGED",
+      "reviewDecision": "APPROVED",
+      "mergedAt": "2026-12-17T17:01:35Z",
+      "closedAt": "2026-12-17T17:01:35Z",
+      "createdAt": "2026-12-17T14:26:21Z",
+      "updatedAt": "2026-12-17T17:01:35Z",
+      "reviewers": [
+        {
+          "login": "evankanderson",
+          "at": "2026-12-17T17:01:25Z"
+        }
+      ]
+    },
+    {
+      "repo": "google/oss-fuzz",
+      "name": "oss-fuzz",
+      "org": "google",
+      "number": 16821,
+      "title": "open5gs: build diameter_message_fuzz",
+      "url": "https://github.com/google/oss-fuzz/pull/16821",
+      "state": "OPEN",
+      "reviewDecision": "REVIEW_REQUIRED",
+      "mergedAt": null,
+      "closedAt": null,
+      "createdAt": "2026-12-16T06:30:29Z",
+      "updatedAt": "2026-12-16T06:31:37Z",
+      "reviewers": []
+    },
+    {
+      "repo": "open5gs/open5gs",
+      "name": "open5gs",
+      "org": "open5gs",
+      "number": 5247,
+      "title": "OSS-Fuzz: Add new fuzzer/corpus/dict targets Diameter (S6a/Gx/Rx/Cx)",
+      "url": "https://github.com/open5gs/open5gs/pull/5247",
+      "state": "MERGED",
+      "reviewDecision": null,
+      "mergedAt": "2026-12-16T05:53:00Z",
+      "closedAt": "2026-12-16T05:53:00Z",
+      "createdAt": "2026-12-04T15:20:56Z",
+      "updatedAt": "2026-12-16T06:31:13Z",
+      "reviewers": []
+    },
+    {
+      "repo": "mindersec/minder",
+      "name": "minder",
+      "org": "mindersec",
+      "number": 7442,
+      "title": "Lay out YAML in profile rule definition cells",
+      "url": "https://github.com/mindersec/minder/pull/7442",
+      "state": "MERGED",
+      "reviewDecision": "APPROVED",
+      "mergedAt": "2026-12-12T21:11:40Z",
+      "closedAt": "2026-12-12T21:11:40Z",
+      "createdAt": "2026-12-11T19:58:48Z",
+      "updatedAt": "2026-12-12T21:11:40Z",
+      "reviewers": [
+        {
+          "login": "codejasleen",
+          "at": "2026-12-12T06:17:03Z"
+        },
+        {
+          "login": "intelligent-ears",
+          "at": "2026-12-12T21:11:25Z"
+        }
+      ]
+    },
+    {
+      "repo": "mindersec/minder",
+      "name": "minder",
+      "org": "mindersec",
+      "number": 7412,
+      "title": "Page evaluation history on time and id",
+      "url": "https://github.com/mindersec/minder/pull/7412",
+      "state": "MERGED",
+      "reviewDecision": "APPROVED",
+      "mergedAt": "2026-12-11T19:43:01Z",
+      "closedAt": "2026-12-11T19:43:01Z",
+      "createdAt": "2026-12-10T22:11:48Z",
+      "updatedAt": "2026-12-11T19:46:12Z",
+      "reviewers": [
+        {
+          "login": "intelligent-ears",
+          "at": "2026-12-11T18:52:35Z"
+        }
+      ]
+    },
+    {
+      "repo": "AFLplusplus/qemuafl",
+      "name": "qemuafl",
+      "org": "AFLplusplus",
+      "number": 89,
+      "title": "cpu-exec: attach the persistent sync word by its offset in the map",
+      "url": "https://github.com/AFLplusplus/qemuafl/pull/89",
+      "state": "MERGED",
+      "reviewDecision": null,
+      "mergedAt": "2026-12-08T19:11:38Z",
+      "closedAt": "2026-12-08T19:11:39Z",
+      "createdAt": "2026-12-06T22:36:40Z",
+      "updatedAt": "2026-12-08T19:11:39Z",
+      "reviewers": []
+    },
+    {
+      "repo": "open5gs/open5gs",
+      "name": "open5gs",
+      "org": "open5gs",
+      "number": 5253,
+      "title": "[Diameter] Skip AVPs that do not resolve against the dictionary (#5252)",
+      "url": "https://github.com/open5gs/open5gs/pull/5253",
+      "state": "MERGED",
+      "reviewDecision": null,
+      "mergedAt": "2026-12-08T01:39:51Z",
+      "closedAt": "2026-12-08T01:39:51Z",
+      "createdAt": "2026-12-04T22:55:26Z",
+      "updatedAt": "2026-12-08T01:44:48Z",
+      "reviewers": []
+    },
+    {
+      "repo": "freeDiameter/freeDiameter",
+      "name": "freeDiameter",
+      "org": "freeDiameter",
+      "number": 107,
+      "title": "libfdproto: do not return invalid AVPs from fd_msg_search_avp()",
+      "url": "https://github.com/freeDiameter/freeDiameter/pull/107",
+      "state": "MERGED",
+      "reviewDecision": null,
+      "mergedAt": "2026-12-06T11:24:26Z",
+      "closedAt": "2026-12-06T11:24:26Z",
+      "createdAt": "2026-12-05T00:54:46Z",
+      "updatedAt": "2026-12-06T11:24:28Z",
+      "reviewers": []
+    },
+    {
+      "repo": "freeDiameter/freeDiameter",
+      "name": "freeDiameter",
+      "org": "freeDiameter",
+      "number": 106,
+      "title": "libfdproto: fix UBSan reports in dictionary construction and lookup",
+      "url": "https://github.com/freeDiameter/freeDiameter/pull/106",
+      "state": "MERGED",
+      "reviewDecision": null,
+      "mergedAt": "2026-12-06T08:10:47Z",
+      "closedAt": "2026-12-06T08:10:47Z",
+      "createdAt": "2026-12-05T00:54:42Z",
+      "updatedAt": "2026-12-06T08:10:56Z",
+      "reviewers": []
+    },
+    {
+      "repo": "shivam-0806/aata_chakki",
+      "name": "aata_chakki",
+      "org": "shivam-0806",
+      "number": 27,
+      "title": "Fix 7 problems found in the AC15 benchmark campaign",
+      "url": "https://github.com/shivam-0806/aata_chakki/pull/27",
+      "state": "MERGED",
+      "reviewDecision": null,
+      "mergedAt": "2026-12-05T18:27:47Z",
+      "closedAt": "2026-12-05T18:27:48Z",
+      "createdAt": "2026-12-05T16:49:04Z",
+      "updatedAt": "2026-12-05T18:27:48Z",
+      "reviewers": []
+    },
+    {
+      "repo": "shivam-0806/aata_chakki",
+      "name": "aata_chakki",
+      "org": "shivam-0806",
+      "number": 25,
+      "title": "triage: CVSS vector and a direct-call path across binaries",
+      "url": "https://github.com/shivam-0806/aata_chakki/pull/25",
+      "state": "MERGED",
+      "reviewDecision": null,
+      "mergedAt": "2026-12-05T02:22:45Z",
+      "closedAt": "2026-12-05T02:22:45Z",
+      "createdAt": "2026-12-04T17:41:55Z",
+      "updatedAt": "2026-12-05T02:22:58Z",
+      "reviewers": []
+    },
+    {
+      "repo": "shivam-0806/aata_chakki",
+      "name": "aata_chakki",
+      "org": "shivam-0806",
+      "number": 23,
+      "title": "novelty: keep the environment selector out of the AFL input",
+      "url": "https://github.com/shivam-0806/aata_chakki/pull/23",
+      "state": "MERGED",
+      "reviewDecision": null,
+      "mergedAt": "2026-12-04T23:55:08Z",
+      "closedAt": "2026-12-04T23:55:08Z",
+      "createdAt": "2026-12-04T12:33:48Z",
+      "updatedAt": "2026-12-04T23:55:15Z",
+      "reviewers": []
+    },
+    {
+      "repo": "shivam-0806/aata_chakki",
+      "name": "aata_chakki",
+      "org": "shivam-0806",
+      "number": 22,
+      "title": "run: replay saved crashes on a second image with --diff",
+      "url": "https://github.com/shivam-0806/aata_chakki/pull/22",
+      "state": "MERGED",
+      "reviewDecision": null,
+      "mergedAt": "2026-12-04T23:55:08Z",
+      "closedAt": "2026-12-04T23:55:08Z",
+      "createdAt": "2026-12-04T11:11:41Z",
+      "updatedAt": "2026-12-04T23:55:08Z",
+      "reviewers": []
+    },
+    {
+      "repo": "shivam-0806/aata_chakki",
+      "name": "aata_chakki",
+      "org": "shivam-0806",
+      "number": 15,
+      "title": "auto: fuzz the top three daemons at once",
+      "url": "https://github.com/shivam-0806/aata_chakki/pull/15",
+      "state": "MERGED",
+      "reviewDecision": null,
+      "mergedAt": "2026-12-03T20:16:18Z",
+      "closedAt": "2026-12-03T20:16:18Z",
+      "createdAt": "2026-12-03T17:30:06Z",
+      "updatedAt": "2026-12-03T20:16:18Z",
+      "reviewers": []
+    },
+    {
+      "repo": "shivam-0806/aata_chakki",
+      "name": "aata_chakki",
+      "org": "shivam-0806",
+      "number": 16,
+      "title": "adaptive: count at most one crash per slice",
+      "url": "https://github.com/shivam-0806/aata_chakki/pull/16",
+      "state": "MERGED",
+      "reviewDecision": null,
+      "mergedAt": "2026-12-03T19:57:31Z",
+      "closedAt": "2026-12-03T19:57:31Z",
+      "createdAt": "2026-12-03T17:32:49Z",
+      "updatedAt": "2026-12-03T19:57:32Z",
+      "reviewers": []
+    },
+    {
+      "repo": "shivam-0806/aata_chakki",
+      "name": "aata_chakki",
+      "org": "shivam-0806",
+      "number": 14,
+      "title": "Remove the frozen v6 and v7 pipelines",
+      "url": "https://github.com/shivam-0806/aata_chakki/pull/14",
+      "state": "MERGED",
+      "reviewDecision": null,
+      "mergedAt": "2026-12-03T19:56:48Z",
+      "closedAt": "2026-12-03T19:56:48Z",
+      "createdAt": "2026-12-03T15:04:05Z",
+      "updatedAt": "2026-12-03T19:56:48Z",
+      "reviewers": []
+    },
+    {
+      "repo": "shivam-0806/aata_chakki",
+      "name": "aata_chakki",
+      "org": "shivam-0806",
+      "number": 13,
+      "title": "auto: admit daemons by protocol, not by import score",
+      "url": "https://github.com/shivam-0806/aata_chakki/pull/13",
+      "state": "MERGED",
+      "reviewDecision": null,
+      "mergedAt": "2026-12-03T13:15:03Z",
+      "closedAt": "2026-12-03T13:15:03Z",
+      "createdAt": "2026-12-03T11:31:53Z",
+      "updatedAt": "2026-12-03T13:15:03Z",
+      "reviewers": []
+    },
+    {
+      "repo": "shivam-0806/aata_chakki",
+      "name": "aata_chakki",
+      "org": "shivam-0806",
+      "number": 11,
+      "title": "Fuzz the ranked network daemons when no target is named",
+      "url": "https://github.com/shivam-0806/aata_chakki/pull/11",
+      "state": "MERGED",
+      "reviewDecision": null,
+      "mergedAt": "2026-12-03T13:14:43Z",
+      "closedAt": "2026-12-03T13:14:43Z",
+      "createdAt": "2026-12-03T10:03:00Z",
+      "updatedAt": "2026-12-03T13:14:44Z",
+      "reviewers": []
+    },
+    {
+      "repo": "shivam-0806/aata_chakki",
+      "name": "aata_chakki",
+      "org": "shivam-0806",
+      "number": 6,
+      "title": "Chakki backend",
+      "url": "https://github.com/shivam-0806/aata_chakki/pull/6",
+      "state": "OPEN",
+      "reviewDecision": null,
+      "mergedAt": null,
+      "closedAt": null,
+      "createdAt": "2026-12-02T00:33:14Z",
+      "updatedAt": "2026-12-02T16:07:29Z",
+      "reviewers": []
+    },
+    {
+      "repo": "mandiant/capa",
+      "name": "capa",
+      "org": "mandiant",
+      "number": 3230,
+      "title": "Fix numeric count feature rendering in very verbose output",
+      "url": "https://github.com/mandiant/capa/pull/3230",
+      "state": "OPEN",
+      "reviewDecision": "REVIEW_REQUIRED",
+      "mergedAt": null,
+      "closedAt": null,
+      "createdAt": "2026-11-10T04:41:15Z",
+      "updatedAt": "2026-11-28T11:15:45Z",
+      "reviewers": [
+        {
+          "login": "mr-tz",
+          "at": "2026-11-16T10:24:00Z"
+        }
+      ]
+    },
+    {
+      "repo": "mandiant/capa",
+      "name": "capa",
+      "org": "mandiant",
+      "number": 3213,
+      "title": "Fix location metadata when loading cached rules",
+      "url": "https://github.com/mandiant/capa/pull/3213",
+      "state": "OPEN",
+      "reviewDecision": "REVIEW_REQUIRED",
+      "mergedAt": null,
+      "closedAt": null,
+      "createdAt": "2026-11-02T04:17:56Z",
+      "updatedAt": "2026-11-11T17:02:06Z",
+      "reviewers": []
+    },
+    {
+      "repo": "rizinorg/rizin",
+      "name": "rizin",
+      "org": "rizinorg",
+      "number": 6988,
+      "title": "Fix concatenated gzip members in the gzip I/O plugin",
+      "url": "https://github.com/rizinorg/rizin/pull/6988",
+      "state": "OPEN",
+      "reviewDecision": "REVIEW_REQUIRED",
+      "mergedAt": null,
+      "closedAt": null,
+      "createdAt": "2026-11-02T04:43:35Z",
+      "updatedAt": "2026-11-10T04:30:50Z",
+      "reviewers": []
+    },
+    {
+      "repo": "awesome-opencode/awesome-opencode",
+      "name": "awesome-opencode",
+      "org": "awesome-opencode",
+      "number": 948,
+      "title": "Add OpenIntercept to plugins",
+      "url": "https://github.com/awesome-opencode/awesome-opencode/pull/948",
+      "state": "CLOSED",
+      "reviewDecision": null,
+      "mergedAt": null,
+      "closedAt": "2026-11-01T16:35:48Z",
+      "createdAt": "2026-10-26T01:10:10Z",
+      "updatedAt": "2026-11-01T16:35:48Z",
+      "reviewers": []
+    },
+    {
+      "repo": "ShubhgIITK25/Agent-Zero-Takneek",
+      "name": "Agent-Zero-Takneek",
+      "org": "ShubhgIITK25",
+      "number": 13,
+      "title": "feat: complete UI/UX overhaul and orchestrator auto…",
+      "url": "https://github.com/ShubhgIITK25/Agent-Zero-Takneek/pull/13",
+      "state": "MERGED",
+      "reviewDecision": null,
+      "mergedAt": "2026-09-01T03:29:43Z",
+      "closedAt": "2026-09-01T03:29:43Z",
+      "createdAt": "2026-08-31T22:59:15Z",
+      "updatedAt": "2026-09-02T13:37:45Z",
+      "reviewers": []
+    },
+    {
+      "repo": "AlokYadavCodes/track-my-course",
+      "name": "track-my-course",
+      "org": "AlokYadavCodes",
+      "number": 9,
+      "title": "Update content_script.js",
+      "url": "https://github.com/AlokYadavCodes/track-my-course/pull/9",
+      "state": "CLOSED",
+      "reviewDecision": null,
+      "mergedAt": null,
+      "closedAt": "2025-09-28T00:22:30Z",
+      "createdAt": "2025-09-23T09:56:58Z",
+      "updatedAt": "2025-09-28T00:22:30Z",
+      "reviewers": []
+    }
+  ],
+  "exhibits": [
+    {
+      "id": "GHSA-9w93-gg67-jc44",
+      "repo": "mindersec/minder",
+      "severity": "critical",
+      "summary": "Minder's minder.yq.evaluate remediation could read the server's environment and files",
+      "url": "https://github.com/mindersec/minder/security/advisories/GHSA-9w93-gg67-jc44",
+      "fix": {
+        "label": "mindersec/minder#7577",
+        "url": "https://github.com/mindersec/minder/pull/7577"
+      }
+    }
+  ]
+}
