@@ -41,8 +41,18 @@ undergraduate at IIT Kanpur, department of intelligent systems
 
 ---
 
+### security advisories
+
+- [GHSA-9w93-gg67-jc44](https://github.com/mindersec/minder/security/advisories/GHSA-9w93-gg67-jc44): Minder's `minder.yq.evaluate` remediation could read the server's environment and files (critical, fixed in [mindersec/minder#7577](https://github.com/mindersec/minder/pull/7577))
+
+---
+
 ### merged pull requests
 
+- [open5gs/open5gs#5247](https://github.com/open5gs/open5gs/pull/5247): OSS-Fuzz: add Diameter fuzzers (S6a/Gx/Rx/Cx)
+- [mindersec/minder#7577](https://github.com/mindersec/minder/pull/7577): disable yq env and file operators in remediation
+- [mindersec/minder#7442](https://github.com/mindersec/minder/pull/7442): lay out YAML in profile rule definition cells
+- [mindersec/minder#7412](https://github.com/mindersec/minder/pull/7412): page evaluation history on time and id
 - [AFLplusplus/qemuafl#89](https://github.com/AFLplusplus/qemuafl/pull/89): cpu-exec: attach the persistent sync word by its offset in the map
 - [open5gs/open5gs#5253](https://github.com/open5gs/open5gs/pull/5253): [Diameter] skip AVPs that do not resolve against the dictionary
 - [freeDiameter/freeDiameter#107](https://github.com/freeDiameter/freeDiameter/pull/107): libfdproto: do not return invalid AVPs from `fd_msg_search_avp()`
@@ -51,7 +61,8 @@ undergraduate at IIT Kanpur, department of intelligent systems
 <details>
 <summary>in review</summary>
 
-- [open5gs/open5gs#5247](https://github.com/open5gs/open5gs/pull/5247): OSS-Fuzz: add Diameter fuzzers (S6a/Gx/Rx/Cx)
+- [google/oss-fuzz#16821](https://github.com/google/oss-fuzz/pull/16821): open5gs: build the Diameter message fuzzer
+- [mindersec/minder#7434](https://github.com/mindersec/minder/pull/7434): allow exception create to look up the entity by name
 - [rizinorg/rizin#6988](https://github.com/rizinorg/rizin/pull/6988): fix concatenated gzip members in the gzip I/O plugin
 - [mandiant/capa#3230](https://github.com/mandiant/capa/pull/3230): fix numeric count feature rendering in very verbose output
 - [mandiant/capa#3213](https://github.com/mandiant/capa/pull/3213): fix location metadata when loading cached rules
