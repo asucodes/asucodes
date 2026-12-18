@@ -1,0 +1,15 @@
+{
+  "open5gs/open5gs#5247": "OSS-Fuzz: add Diameter fuzzers (S6a/Gx/Rx/Cx)",
+  "mindersec/minder#7577": "disable yq env and file operators in remediation",
+  "mindersec/minder#7442": "lay out YAML in profile rule definition cells",
+  "mindersec/minder#7412": "page evaluation history on time and id",
+  "AFLplusplus/qemuafl#89": "cpu-exec: attach the persistent sync word by its offset in the map",
+  "open5gs/open5gs#5253": "[Diameter] skip AVPs that do not resolve against the dictionary",
+  "freeDiameter/freeDiameter#107": "libfdproto: do not return invalid AVPs from `fd_msg_search_avp()`",
+  "freeDiameter/freeDiameter#106": "libfdproto: fix UBSan reports in dictionary construction and lookup",
+  "google/oss-fuzz#16821": "open5gs: build the Diameter message fuzzer",
+  "mindersec/minder#7434": "allow exception create to look up the entity by name",
+  "rizinorg/rizin#6988": "fix concatenated gzip members in the gzip I/O plugin",
+  "mandiant/capa#3230": "fix numeric count feature rendering in very verbose output",
+  "mandiant/capa#3213": "fix location metadata when loading cached rules"
+}

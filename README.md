@@ -41,19 +41,25 @@ undergraduate at IIT Kanpur, department of intelligent systems
 
 ---
 
+<!-- UPSTREAM:START -->
 ### security advisories
 
-- [GHSA-9w93-gg67-jc44](https://github.com/mindersec/minder/security/advisories/GHSA-9w93-gg67-jc44): Minder's `minder.yq.evaluate` remediation could read the server's environment and files (critical, fixed in [mindersec/minder#7577](https://github.com/mindersec/minder/pull/7577))
+- [GHSA-9w93-gg67-jc44](https://github.com/mindersec/minder/security/advisories/GHSA-9w93-gg67-jc44): Minder's `minder.yq.evaluate` remediation could read the server's environment and files (critical, CVSS 9.9, fixed in [mindersec/minder#7577](https://github.com/mindersec/minder/pull/7577))
 
 ---
 
 ### pull requests
 
-<details>
-<summary>merged</summary>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/upstream-dark.svg">
+  <img src="assets/upstream-light.svg" width="100%" alt="Timeline of my upstream pull requests over the last 8 weeks: 8 merged, 5 in review across 7 projects">
+</picture>
 
-- [open5gs/open5gs#5247](https://github.com/open5gs/open5gs/pull/5247): OSS-Fuzz: add Diameter fuzzers (S6a/Gx/Rx/Cx)
+<details>
+<summary>merged (8)</summary>
+
 - [mindersec/minder#7577](https://github.com/mindersec/minder/pull/7577): disable yq env and file operators in remediation
+- [open5gs/open5gs#5247](https://github.com/open5gs/open5gs/pull/5247): OSS-Fuzz: add Diameter fuzzers (S6a/Gx/Rx/Cx)
 - [mindersec/minder#7442](https://github.com/mindersec/minder/pull/7442): lay out YAML in profile rule definition cells
 - [mindersec/minder#7412](https://github.com/mindersec/minder/pull/7412): page evaluation history on time and id
 - [AFLplusplus/qemuafl#89](https://github.com/AFLplusplus/qemuafl/pull/89): cpu-exec: attach the persistent sync word by its offset in the map
@@ -64,15 +70,16 @@ undergraduate at IIT Kanpur, department of intelligent systems
 </details>
 
 <details>
-<summary>in review</summary>
+<summary>in review (5)</summary>
 
-- [google/oss-fuzz#16821](https://github.com/google/oss-fuzz/pull/16821): open5gs: build the Diameter message fuzzer
 - [mindersec/minder#7434](https://github.com/mindersec/minder/pull/7434): allow exception create to look up the entity by name
-- [rizinorg/rizin#6988](https://github.com/rizinorg/rizin/pull/6988): fix concatenated gzip members in the gzip I/O plugin
+- [google/oss-fuzz#16821](https://github.com/google/oss-fuzz/pull/16821): open5gs: build the Diameter message fuzzer
 - [mandiant/capa#3230](https://github.com/mandiant/capa/pull/3230): fix numeric count feature rendering in very verbose output
 - [mandiant/capa#3213](https://github.com/mandiant/capa/pull/3213): fix location metadata when loading cached rules
+- [rizinorg/rizin#6988](https://github.com/rizinorg/rizin/pull/6988): fix concatenated gzip members in the gzip I/O plugin
 
 </details>
+<!-- UPSTREAM:END -->
 
 ---
 
