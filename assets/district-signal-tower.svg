@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" role="img" aria-label="THE SIGNAL TOWER">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#102436"/><stop offset="1" stop-color="#244654"/></linearGradient><radialGradient id="halo"><stop stop-color="#3a7581" stop-opacity=".36"/><stop offset="1" stop-color="#183442" stop-opacity="0"/></radialGradient></defs>
+<rect width="740" height="330" rx="16" fill="url(#bg)"/><ellipse cx="370" cy="160" rx="310" ry="180" fill="url(#halo)"/>
+<g fill="#d8e7df" opacity=".55"><circle cx="64" cy="48" r="2"/><circle cx="145" cy="91" r="1.5"/><circle cx="625" cy="60" r="2"/><circle cx="685" cy="130" r="1.5"/></g>
+<g transform="translate(370 15)" stroke="#8ab9bb" stroke-width="4" stroke-linejoin="round">
+      <path d="M-90 270L-62 125H62L90 270Z" fill="#315567"/><path d="M-70 170H70M-80 220H80" opacity=".35" fill="none"/>
+      <path d="M0 125V70M-25 97L0 70 25 97M0 70V38" fill="none" stroke="#e4d5a8"/>
+      <path d="M-40 145h18v20h-18zm62 0h18v20H22zm-62 42h18v20h-18zm62 0h18v20H22z" fill="#f3d18d" stroke="none"/>
+      <circle cx="0" cy="38" r="8" fill="#f3d18d" stroke="none"/>
+      <path d="M-120 75Q-175 20-225 75M120 75Q175 20 225 75M-155 38Q-220 -28-285 38M155 38Q220 -28 285 38" fill="none" stroke="#61cbd2" opacity=".65"/>
+    </g>
+<path d="M28 286H712" stroke="#7da5a5" stroke-opacity=".35"/>
+<g font-family="Arial,sans-serif"><text x="34" y="42" fill="#94c5c7" font-size="12" letter-spacing="3">DISTRICT RECORD</text><text x="34" y="315" fill="#f0eadb" font-size="17" letter-spacing="2">THE SIGNAL TOWER</text><text x="706" y="315" text-anchor="end" fill="#9bb9bd" font-size="12">Trust boundaries · OpenIntercept</text></g>
+<rect x="1" y="1" width="738" height="328" rx="15" fill="none" stroke="#89b1b2" stroke-opacity=".38"/>
+</svg>

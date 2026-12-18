@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" role="img" aria-label="THE APIARY">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#102436"/><stop offset="1" stop-color="#244654"/></linearGradient><radialGradient id="halo"><stop stop-color="#3a7581" stop-opacity=".36"/><stop offset="1" stop-color="#183442" stop-opacity="0"/></radialGradient></defs>
+<rect width="740" height="330" rx="16" fill="url(#bg)"/><ellipse cx="370" cy="160" rx="310" ry="180" fill="url(#halo)"/>
+<g fill="#d8e7df" opacity=".55"><circle cx="64" cy="48" r="2"/><circle cx="145" cy="91" r="1.5"/><circle cx="625" cy="60" r="2"/><circle cx="685" cy="130" r="1.5"/></g>
+<g transform="translate(370 25)" stroke="#f1d39a" stroke-width="3">
+      <path d="M-250 275Q-180 215-90 250Q0 185 95 248Q185 205 260 275Z" fill="#34594f" stroke="none"/>
+      <g fill="#d5a568"><path d="M-155 245V165L-115 138-75 165v80Z"/><path d="M-42 250V150L0 122 42 150v100Z"/><path d="M80 245V174L115 150 150 174v71Z"/></g>
+      <g stroke="#8d6949" stroke-width="5"><path d="M-145 190h60m-60 22h60m-60 22h60M-32 178h64m-64 23h64m-64 23h64M90 192h50m-50 20h50"/></g>
+      <g fill="#f5da9b" stroke="none"><circle cx="-215" cy="240" r="5"/><circle cx="-195" cy="222" r="4"/><circle cx="196" cy="238" r="5"/><circle cx="220" cy="214" r="4"/><circle cx="-5" cy="92" r="4"/></g>
+      <g fill="none" stroke="#f4c96c" stroke-width="2"><path d="M-190 100l14-8 14 8v16l-14 8-14-8Z"/><path d="M165 112l14-8 14 8v16l-14 8-14-8Z"/></g>
+    </g>
+<path d="M28 286H712" stroke="#7da5a5" stroke-opacity=".35"/>
+<g font-family="Arial,sans-serif"><text x="34" y="42" fill="#94c5c7" font-size="12" letter-spacing="3">DISTRICT RECORD</text><text x="34" y="315" fill="#f0eadb" font-size="17" letter-spacing="2">THE APIARY</text><text x="706" y="315" text-anchor="end" fill="#9bb9bd" font-size="12">Opportunity intelligence · honeybe</text></g>
+<rect x="1" y="1" width="738" height="328" rx="15" fill="none" stroke="#89b1b2" stroke-opacity=".38"/>
+</svg>

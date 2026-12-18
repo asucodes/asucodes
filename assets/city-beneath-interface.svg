@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" role="img" aria-labelledby="title desc">
+<title id="title">The City Beneath the Interface</title>
+<desc id="desc">A fictional night-time city cross-section. Research districts sit above streets, while illuminated cables, tunnels and a flowing river run underneath.</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#081624"/><stop offset=".68" stop-color="#18384a"/><stop offset="1" stop-color="#315565"/></linearGradient>
+  <linearGradient id="earth" x2="0" y2="1"><stop stop-color="#243943"/><stop offset="1" stop-color="#101f2a"/></linearGradient>
+  <linearGradient id="water" x2="0" y2="1"><stop stop-color="#56d7df"/><stop offset="1" stop-color="#147c9c"/></linearGradient>
+  <linearGradient id="tower" x2="1" y2="1"><stop stop-color="#547f8b"/><stop offset="1" stop-color="#233e50"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="soil" width="84" height="42" patternUnits="userSpaceOnUse"><path d="M0 15 Q20 4 42 15 T84 15 M-8 35 Q12 24 34 35 T76 35" fill="none" stroke="#5d7471" stroke-opacity=".16" stroke-width="2"/></pattern>
+</defs>
+<rect width="1600" height="760" fill="url(#sky)"/>
+<!-- stars and moon -->
+<g fill="#d4e8e4" opacity=".75">
+  <circle cx="1100" cy="76" r="2"/><circle cx="1190" cy="126" r="1.5"/><circle cx="1370" cy="65" r="2"/><circle cx="1490" cy="144" r="1.5"/><circle cx="950" cy="115" r="1.5"/><circle cx="870" cy="58" r="1"/><circle cx="1280" cy="190" r="1.5"/><circle cx="1040" cy="200" r="1"/><circle cx="1530" cy="48" r="1.5"/>
+</g>
+<circle cx="1398" cy="104" r="43" fill="#e6d9b7" opacity=".92"/><circle cx="1417" cy="91" r="40" fill="#102b3b"/>
+<path d="M0 322 Q220 245 410 306 T820 292 T1220 310 T1600 270 V520 H0Z" fill="#214252" opacity=".8"/>
+<path d="M0 365 Q200 310 390 354 T800 342 T1200 360 T1600 330 V520 H0Z" fill="#294f5b" opacity=".72"/>
+<!-- title -->
+<g font-family="Georgia,serif" fill="#f2ead8">
+  <text x="72" y="86" font-size="16" letter-spacing="5" fill="#9bc6c8">FIELD ATLAS 001</text>
+  <text x="70" y="146" font-size="48" font-weight="bold">THE CITY BENEATH</text>
+  <text x="70" y="199" font-size="48" font-weight="bold">THE INTERFACE</text>
+  <text x="73" y="234" font-family="Arial,sans-serif" font-size="17" letter-spacing="2" fill="#b4ccd0">AN ONGOING SURVEY OF INVISIBLE INFRASTRUCTURE</text>
+</g>
+<g font-family="Arial,sans-serif" fill="#8fb9c1" font-size="12" letter-spacing="2"><text x="1260" y="48">NIGHT SURVEY / 01</text><text x="70" y="286">SURFACE LEVEL · WHAT THE WORLD SEES</text></g>
+<!-- distant skyline -->
+<g fill="#172f40" opacity=".95">
+ <path d="M0 450V392h50v-46h44v104h43v-78h65v78h46v-58h49v58h40v-94h58v94h39v-62h58v62h45v-88h62v88h38v-47h52v47h36v-73h66v73h44v-55h54v55h42v-102h74v102h48v-63h60v63h40v-91h68v91h47v-57h50v57h44v-83h70v83h40v-49h49v49h53v-91h64v91h38v-68h61v68h40v-52h50v52h27v70H0Z"/>
+</g>
+<!-- ground platform -->
+<path d="M0 472 Q240 457 460 470 T900 464 T1320 472 T1600 465 V526 H0Z" fill="#45635e"/>
+<path d="M0 485 Q250 474 500 485 T1000 478 T1600 484" fill="none" stroke="#9ab18c" stroke-width="3" opacity=".45"/>
+<!-- buildings left -->
+<g stroke="#668b8d" stroke-width="2">
+ <path d="M75 470V365h76v105Z" fill="#345a67"/><path d="M91 365l22-23 22 23Z" fill="#527d80"/>
+ <path d="M160 470V398h65v72Z" fill="#294c5e"/><path d="M173 414h10v15h-10zm22 0h10v15h-10zm-22 29h10v15h-10zm22 0h10v15h-10z" fill="#f0c987" stroke="none"/>
+ <path d="M245 470V382h91v88Z" fill="#325766"/><path d="M261 397h12v17h-12zm24 0h12v17h-12zm24 0h12v17h-12zm-48 29h12v17h-12zm24 0h12v17h-12zm24 0h12v17h-12z" fill="#f4ca83" stroke="none"/>
+</g>
+<!-- apiary hill and hives -->
+<path d="M0 470 Q90 422 190 446 Q265 405 375 467Z" fill="#496d60"/>
+<g>
+ <path d="M80 441v-27l20-12 20 12v27Z" fill="#d4a96f" stroke="#f0d39b" stroke-width="2"/><path d="M86 423h28M86 432h28" stroke="#8c694c" stroke-width="3"/>
+ <path d="M137 448v-34l23-13 23 13v34Z" fill="#c8985f" stroke="#f0d39b" stroke-width="2"/><path d="M145 423h30M145 434h30" stroke="#8c694c" stroke-width="3"/>
+ <path d="M209 445v-26l18-10 18 10v26Z" fill="#d4a96f" stroke="#f0d39b" stroke-width="2"/><path d="M216 426h23M216 434h23" stroke="#8c694c" stroke-width="3"/>
+ <g fill="#f6d78c"><circle cx="54" cy="443" r="3"/><circle cx="190" cy="458" r="3"/><circle cx="266" cy="451" r="3"/></g>
+</g>
+<!-- central city blocks -->
+<g stroke="#668c91" stroke-width="2">
+ <path d="M385 470V378h90v92Z" fill="#315765"/><path d="M405 397h12v16h-12zm27 0h12v16h-12zm-27 28h12v16h-12zm27 0h12v16h-12z" fill="#f0ca8c" stroke="none"/>
+ <path d="M485 470V344h90v126Z" fill="#294b5c"/><path d="M502 361h13v17h-13zm29 0h13v17h-13zm-29 30h13v17h-13zm29 0h13v17h-13zm-29 30h13v17h-13zm29 0h13v17h-13z" fill="#f2ca87" stroke="none"/>
+ <path d="M1090 470V366h82v104Z" fill="#315765"/><path d="M1107 384h12v17h-12zm26 0h12v17h-12zm-26 29h12v17h-12zm26 0h12v17h-12z" fill="#f2ca87" stroke="none"/>
+ <path d="M1184 470V397h88v73Z" fill="#294b5c"/><path d="M1200 413h12v17h-12zm26 0h12v17h-12zm26 0h12v17h-12zm-52 29h12v17h-12zm26 0h12v17h-12z" fill="#f2ca87" stroke="none"/>
+</g>
+<!-- signal tower -->
+<g stroke="#83aeb0" stroke-width="3">
+ <path d="M690 470L718 273h122l34 197Z" fill="url(#tower)"/>
+ <path d="M711 329h139M704 380h157M697 431h171" fill="none" opacity=".45"/>
+ <path d="M779 273V220m-25 38 25-38 25 38M779 220V185" fill="none" stroke="#d5c79f" stroke-width="4"/>
+ <path d="M765 185h28" stroke="#d5c79f" stroke-width="4"/>
+ <path d="M739 300h15v18h-15zm38 0h15v18h-15zm-38 48h15v18h-15zm38 0h15v18h-15zm-38 48h15v18h-15zm38 0h15v18h-15z" fill="#f4d18b" stroke="none"/>
+ <circle cx="779" cy="220" r="9" fill="#f5d38d" stroke="none" filter="url(#glow)"/>
+</g>
+<!-- broadcast pier -->
+<path d="M1285 468Q1370 437 1450 455T1600 451v20h-315Z" fill="#456b66"/>
+<g stroke="#8eb7b8" stroke-width="3" fill="#315968">
+ <path d="M1350 457l32-98 32 98Z"/><path d="M1382 359v-61m-24 34 24-34 24 34" fill="none"/>
+ <path d="M1382 301q-42-34-70 0M1382 301q42-34 70 0M1382 301q-65-63-110-8M1382 301q65-63 110-8" fill="none" stroke="#77d6d8" opacity=".75"/>
+ <path d="M1330 457v-35h105v35Z" fill="#294a5b"/>
+ <rect x="1346" y="435" width="12" height="12" fill="#f5d18d" stroke="none"/><rect x="1370" y="435" width="12" height="12" fill="#f5d18d" stroke="none"/><rect x="1394" y="435" width="12" height="12" fill="#f5d18d" stroke="none"/>
+</g>
+<!-- street bridge -->
+<path d="M0 477Q270 462 500 478T1000 475T1600 474" stroke="#b6b08c" stroke-width="8" fill="none"/>
+<path d="M0 485Q270 470 500 486T1000 483T1600 482" stroke="#263e43" stroke-width="3" fill="none"/>
+<!-- underground cutaway -->
+<path d="M0 510Q250 496 500 511T1000 505T1600 509V760H0Z" fill="url(#earth)"/>
+<path d="M0 510Q250 496 500 511T1000 505T1600 509V760H0Z" fill="url(#soil)"/>
+<path d="M0 549Q250 535 500 550T1000 544T1600 548M0 694Q250 681 500 695T1000 690T1600 694" stroke="#69817a" stroke-opacity=".28" stroke-width="2" fill="none"/>
+<g font-family="Arial,sans-serif" font-size="12" letter-spacing="2" fill="#9cb8b5"><text x="72" y="538">BELOW GROUND · THE MECHANISMS</text><text x="1370" y="738">SECTION A—A</text></g>
+<!-- tunnels -->
+<g fill="none" stroke-linecap="round">
+ <path d="M125 628Q230 575 340 628T560 628Q650 628 710 602" stroke="#748b82" stroke-width="30" opacity=".5"/>
+ <path d="M125 628Q230 575 340 628T560 628Q650 628 710 602" stroke="#152d37" stroke-width="21"/>
+ <path d="M900 609Q1010 570 1115 618T1330 624T1530 600" stroke="#748b82" stroke-width="30" opacity=".5"/>
+ <path d="M900 609Q1010 570 1115 618T1330 624T1530 600" stroke="#152d37" stroke-width="21"/>
+ <path d="M270 702Q390 650 520 696T780 700T1020 688T1300 700" stroke="#d3a86e" stroke-width="7" stroke-dasharray="3 14" opacity=".8"/>
+ <path d="M600 548V601M980 548V585M1440 548V590" stroke="#ad9870" stroke-width="7"/>
+</g>
+<!-- tunnel windows -->
+<g fill="#f5d18c" filter="url(#glow)"><circle cx="220" cy="612" r="4"/><circle cx="305" cy="616" r="4"/><circle cx="435" cy="633" r="4"/><circle cx="1030" cy="600" r="4"/><circle cx="1190" cy="625" r="4"/><circle cx="1380" cy="616" r="4"/></g>
+<!-- river -->
+<path id="river" d="M0 655 C190 590 265 735 465 688 S745 595 905 665 S1210 735 1370 675 S1510 640 1600 655" fill="none" stroke="#0b526d" stroke-width="31" stroke-linecap="round"/>
+<path d="M0 655 C190 590 265 735 465 688 S745 595 905 665 S1210 735 1370 675 S1510 640 1600 655" fill="none" stroke="url(#water)" stroke-width="20" stroke-linecap="round" filter="url(#glow)"/>
+<path d="M0 649 C190 584 265 729 465 682 S745 589 905 659 S1210 729 1370 669 S1510 634 1600 649" fill="none" stroke="#c2f5ed" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+<!-- station markers -->
+<g font-family="Arial,sans-serif" font-size="11" letter-spacing="1.4" fill="#e4e5cf">
+ <circle cx="779" cy="513" r="5" fill="#f3cf8c"/><text x="795" y="517">SIGNAL TOWER</text>
+ <circle cx="170" cy="513" r="5" fill="#f3cf8c"/><text x="185" y="517">THE APIARY</text>
+ <circle cx="1092" cy="513" r="5" fill="#f3cf8c"/><text x="1107" y="517">BROADCAST PIER</text>
+ <text x="70" y="735" fill="#9ec4c6">SIGNALS</text><text x="300" y="735" fill="#9ec4c6">TUNNELS</text><text x="510" y="735" fill="#9ec4c6">STORAGE</text><text x="820" y="735" fill="#9ec4c6">CURRENTS</text>
+</g>
+<rect x="1" y="1" width="1598" height="758" fill="none" stroke="#83aeb0" stroke-opacity=".32" stroke-width="2"/>
+</svg>

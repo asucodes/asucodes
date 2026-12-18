@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="330" viewBox="0 0 740 330" role="img" aria-label="THE BROADCAST PIER">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#102436"/><stop offset="1" stop-color="#244654"/></linearGradient><radialGradient id="halo"><stop stop-color="#3a7581" stop-opacity=".36"/><stop offset="1" stop-color="#183442" stop-opacity="0"/></radialGradient></defs>
+<rect width="740" height="330" rx="16" fill="url(#bg)"/><ellipse cx="370" cy="160" rx="310" ry="180" fill="url(#halo)"/>
+<g fill="#d8e7df" opacity=".55"><circle cx="64" cy="48" r="2"/><circle cx="145" cy="91" r="1.5"/><circle cx="625" cy="60" r="2"/><circle cx="685" cy="130" r="1.5"/></g>
+<g transform="translate(370 8)" stroke="#8ab9bb" stroke-width="4" stroke-linejoin="round" fill="none">
+      <path d="M-190 270H210" stroke="#577c79" stroke-width="14"/>
+      <path d="M-45 265L0 105 45 265Z" fill="#31596a"/><path d="M0 105V35M-28 75L0 35 28 75" stroke="#e5d6ac"/>
+      <path d="M0 35Q-85 -35-155 35M0 35Q85 -35 155 35M0 35Q-125 -92-225 20M0 35Q125 -92 225 20" stroke="#65d1d4" opacity=".72"/>
+      <path d="M-130 264V200H130V264Z" fill="#294d5e"/><path d="M-90 220h25v25h-25zm55 0h25v25h-25zm55 0h25v25H20z" fill="#f1ce8a" stroke="none"/>
+      <path d="M-260 285Q-180 265-100 285T60 285T220 285" stroke="#4ac0cf" stroke-width="5" opacity=".8"/>
+    </g>
+<path d="M28 286H712" stroke="#7da5a5" stroke-opacity=".35"/>
+<g font-family="Arial,sans-serif"><text x="34" y="42" fill="#94c5c7" font-size="12" letter-spacing="3">DISTRICT RECORD</text><text x="34" y="315" fill="#f0eadb" font-size="17" letter-spacing="2">THE BROADCAST PIER</text><text x="706" y="315" text-anchor="end" fill="#9bb9bd" font-size="12">Real-time WebRTC · streamit</text></g>
+<rect x="1" y="1" width="738" height="328" rx="15" fill="none" stroke="#89b1b2" stroke-opacity=".38"/>
+</svg>

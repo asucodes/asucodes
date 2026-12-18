@@ -1,90 +1,76 @@
-<img align="right" height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asucodes&layout=compact&theme=default&hide_border=true" alt="Top languages" />
+<div align="center">
+  <img src="./assets/city-beneath-interface.gif" alt="The City Beneath the Interface: a night-time cutaway city with an underground river, tunnels and illuminated research districts" width="100%" />
+</div>
 
-### hi, I'm asu
+<div align="center">
+  <sub>FIELD ATLAS 001 · AN ONGOING SURVEY OF INVISIBLE INFRASTRUCTURE</sub>
+</div>
 
-undergraduate at IIT Kanpur, department of intelligent systems
+# The City Beneath the Interface
 
-- currently focused on security research and fuzzing, systems programming, networking and web engineering
-- comfortable across the stack: from deploying Linux servers to shipping production web apps
+Most of a system is hidden from view.
 
----
+The interface is the street level. Underneath it are the signals, protocols, trust boundaries, filesystems and small mechanisms that make the whole thing work. I spend my time exploring that lower city: understanding how it behaves, finding where its assumptions break, and building instruments to inspect it.
 
-### stack
-
-**security and systems**
-
-![AFL++](https://img.shields.io/badge/AFL%2B%2B-333333?style=flat)
-![libFuzzer](https://img.shields.io/badge/libFuzzer-333333?style=flat)
-![OSS-Fuzz](https://img.shields.io/badge/OSS--Fuzz-333333?style=flat)
-![Sanitizers](https://img.shields.io/badge/ASan%20%2F%20UBSan-262D3A?style=flat&logo=llvm&logoColor=white)
-![QEMU](https://img.shields.io/badge/QEMU-FF6600?style=flat&logo=qemu&logoColor=white)
-![GDB](https://img.shields.io/badge/GDB-333333?style=flat)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
-![Android NDK](https://img.shields.io/badge/Android%20NDK-3DDC84?style=flat&logo=android&logoColor=white)
-
-**languages and web**
-
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat)
+I'm **asu**, an undergraduate at **IIT Kanpur**, studying Intelligent Systems. My current interests sit around security research, fuzzing, systems programming, networking and web engineering.
 
 ---
 
-### security advisories
+## Districts under observation
 
-- [GHSA-9w93-gg67-jc44](https://github.com/mindersec/minder/security/advisories/GHSA-9w93-gg67-jc44): Minder's `minder.yq.evaluate` remediation could read the server's environment and files (critical, fixed in [mindersec/minder#7577](https://github.com/mindersec/minder/pull/7577))
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/asucodes/OpenIntercept">
+        <img src="./assets/district-signal-tower.svg" alt="The Signal Tower" width="100%" />
+      </a>
+      <b><a href="https://github.com/asucodes/OpenIntercept">01 · The Signal Tower — OpenIntercept</a></b><br />
+      A control point at the boundary between AI agents and their tools. Inspect, edit, spoof or drop tool calls before they reach the model.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/asucodes/honeybe">
+        <img src="./assets/district-apiary.svg" alt="The Apiary" width="100%" />
+      </a>
+      <b><a href="https://github.com/asucodes/honeybe">02 · The Apiary — honeybe</a></b><br />
+      An intelligent bug bounty opportunity index, comparing programs by payout reliability, crowding, response and scope fit.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/asucodes/HousemanFS">
+        <img src="./assets/district-underworks.svg" alt="The Underworks" width="100%" />
+      </a>
+      <b><a href="https://github.com/asucodes/HousemanFS">03 · The Underworks — HousemanFS</a></b><br />
+      Read-only filesystem accounting for Windows. Follow every byte, verify what can actually be reclaimed, and explain the result.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/asucodes/streamit">
+        <img src="./assets/district-broadcast-pier.svg" alt="The Broadcast Pier" width="100%" />
+      </a>
+      <b><a href="https://github.com/asucodes/streamit">04 · The Broadcast Pier — streamit</a></b><br />
+      A real-time WebRTC watch party for sharing a screen or camera and interacting with people watching live.
+    </td>
+  </tr>
+</table>
+
+## Dispatches from other districts
+
+Not every expedition happens inside my own repositories. A few upstream contributions:
+
+- **Open5GS:** [Added Diameter fuzzers for S6a, Gx, Rx and Cx](https://github.com/open5gs/open5gs/pull/5247).
+- **freeDiameter:** [Fixed invalid AVP results from `fd_msg_search_avp()`](https://github.com/freeDiameter/freeDiameter/pull/107) and [UBSan reports in dictionary construction and lookup](https://github.com/freeDiameter/freeDiameter/pull/106).
+- **Minder:** [Disabled yq environment and file operators in remediation](https://github.com/mindersec/minder/pull/7577).
+- **QEMU AFL++:** [Attached the persistent sync word by its offset in the map](https://github.com/AFLplusplus/qemuafl/pull/89).
+
+## Side streets
+
+A few smaller paths worth exploring: [bypass-DPI-on-firewalls](https://github.com/asucodes/bypass-DPI-on-firewalls) · [dumb-oedipus-wordle-engine](https://github.com/asucodes/dumb-oedipus-wordle-engine).
 
 ---
 
-### pull requests
-
-<details>
-<summary>merged</summary>
-
-- [open5gs/open5gs#5247](https://github.com/open5gs/open5gs/pull/5247): OSS-Fuzz: add Diameter fuzzers (S6a/Gx/Rx/Cx)
-- [mindersec/minder#7577](https://github.com/mindersec/minder/pull/7577): disable yq env and file operators in remediation
-- [mindersec/minder#7442](https://github.com/mindersec/minder/pull/7442): lay out YAML in profile rule definition cells
-- [mindersec/minder#7412](https://github.com/mindersec/minder/pull/7412): page evaluation history on time and id
-- [AFLplusplus/qemuafl#89](https://github.com/AFLplusplus/qemuafl/pull/89): cpu-exec: attach the persistent sync word by its offset in the map
-- [open5gs/open5gs#5253](https://github.com/open5gs/open5gs/pull/5253): [Diameter] skip AVPs that do not resolve against the dictionary
-- [freeDiameter/freeDiameter#107](https://github.com/freeDiameter/freeDiameter/pull/107): libfdproto: do not return invalid AVPs from `fd_msg_search_avp()`
-- [freeDiameter/freeDiameter#106](https://github.com/freeDiameter/freeDiameter/pull/106): libfdproto: fix UBSan reports in dictionary construction and lookup
-
-</details>
-
-<details>
-<summary>in review</summary>
-
-- [google/oss-fuzz#16821](https://github.com/google/oss-fuzz/pull/16821): open5gs: build the Diameter message fuzzer
-- [mindersec/minder#7434](https://github.com/mindersec/minder/pull/7434): allow exception create to look up the entity by name
-- [rizinorg/rizin#6988](https://github.com/rizinorg/rizin/pull/6988): fix concatenated gzip members in the gzip I/O plugin
-- [mandiant/capa#3230](https://github.com/mandiant/capa/pull/3230): fix numeric count feature rendering in very verbose output
-- [mandiant/capa#3213](https://github.com/mandiant/capa/pull/3213): fix location metadata when loading cached rules
-
-</details>
-
----
-
-### stats
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=asucodes&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="160" src="https://streak-stats.demolab.com?user=asucodes&hide_border=true" alt="GitHub streak" />
-</p>
-
----
-
-### reach
-
-[blog](https://blog.onepetaflop.in) · [mail](mailto:ashirvadd26@iitk.ac.in) · [x](https://x.com/asupasuyo)
+<div align="center">
+  <sub>FIELD NOTES, EXPERIMENTS & OCCASIONAL FINDS</sub><br />
+  <a href="https://blog.onepetaflop.in">onepetaflop.in</a> · <a href="https://github.com/asucodes">GitHub</a>
+  <br /><br />
+  <sub>There is always more beneath the surface.</sub>
+</div>
