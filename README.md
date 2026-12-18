@@ -47,7 +47,10 @@ undergraduate at IIT Kanpur, department of intelligent systems
 
 ---
 
-### merged pull requests
+### pull requests
+
+<details>
+<summary>merged</summary>
 
 - [open5gs/open5gs#5247](https://github.com/open5gs/open5gs/pull/5247): OSS-Fuzz: add Diameter fuzzers (S6a/Gx/Rx/Cx)
 - [mindersec/minder#7577](https://github.com/mindersec/minder/pull/7577): disable yq env and file operators in remediation
@@ -57,6 +60,8 @@ undergraduate at IIT Kanpur, department of intelligent systems
 - [open5gs/open5gs#5253](https://github.com/open5gs/open5gs/pull/5253): [Diameter] skip AVPs that do not resolve against the dictionary
 - [freeDiameter/freeDiameter#107](https://github.com/freeDiameter/freeDiameter/pull/107): libfdproto: do not return invalid AVPs from `fd_msg_search_avp()`
 - [freeDiameter/freeDiameter#106](https://github.com/freeDiameter/freeDiameter/pull/106): libfdproto: fix UBSan reports in dictionary construction and lookup
+
+</details>
 
 <details>
 <summary>in review</summary>
