@@ -52,7 +52,10 @@ undergraduate at IIT Kanpur, department of intelligent systems
 <details>
 <summary>merged</summary>
 
+- [google/oss-fuzz#16821](https://github.com/google/oss-fuzz/pull/16821): open5gs: build the Diameter message fuzzer
 - [open5gs/open5gs#5247](https://github.com/open5gs/open5gs/pull/5247): OSS-Fuzz: add Diameter fuzzers (S6a/Gx/Rx/Cx)
+- [mindersec/minder#7434](https://github.com/mindersec/minder/pull/7434): allow exception create to look up the entity by name
+- [mindersec/minder#7586](https://github.com/mindersec/minder/pull/7586): give vulncheck test repos their server's client
 - [mindersec/minder#7577](https://github.com/mindersec/minder/pull/7577): disable yq env and file operators in remediation
 - [mindersec/minder#7442](https://github.com/mindersec/minder/pull/7442): lay out YAML in profile rule definition cells
 - [mindersec/minder#7412](https://github.com/mindersec/minder/pull/7412): page evaluation history on time and id
@@ -66,8 +69,6 @@ undergraduate at IIT Kanpur, department of intelligent systems
 <details>
 <summary>in review</summary>
 
-- [google/oss-fuzz#16821](https://github.com/google/oss-fuzz/pull/16821): open5gs: build the Diameter message fuzzer
-- [mindersec/minder#7434](https://github.com/mindersec/minder/pull/7434): allow exception create to look up the entity by name
 - [rizinorg/rizin#6988](https://github.com/rizinorg/rizin/pull/6988): fix concatenated gzip members in the gzip I/O plugin
 - [mandiant/capa#3230](https://github.com/mandiant/capa/pull/3230): fix numeric count feature rendering in very verbose output
 - [mandiant/capa#3213](https://github.com/mandiant/capa/pull/3213): fix location metadata when loading cached rules
